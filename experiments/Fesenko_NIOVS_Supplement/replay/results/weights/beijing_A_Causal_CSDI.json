@@ -1,0 +1,17 @@
+{
+  "unit": "beijing/A",
+  "model": "Causal_CSDI",
+  "seed": 2026,
+  "d": 48,
+  "lr": 0.003,
+  "epochs": 60,
+  "patience": 10,
+  "n_params": 37348,
+  "val_rmse": 0.3163444995880127,
+  "best_ep": 52,
+  "epochs_run": 60,
+  "epochs_max": 60,
+  "train_s": 205.79208600000004,
+  "torch_version": "2.6.0+cpu",
+  "sha256": "45e5276c8a483062a1102d0d1f2708120dc277f04c16b2183abe09082c9d13e8"
+}

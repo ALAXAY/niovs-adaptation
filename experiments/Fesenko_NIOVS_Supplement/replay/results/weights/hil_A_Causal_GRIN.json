@@ -1,0 +1,17 @@
+{
+  "unit": "hil/A",
+  "model": "Causal_GRIN",
+  "seed": 2026,
+  "d": 48,
+  "lr": 0.003,
+  "epochs": 60,
+  "patience": 10,
+  "n_params": 27265,
+  "val_rmse": 0.20808446407318115,
+  "best_ep": 18,
+  "epochs_run": 28,
+  "epochs_max": 60,
+  "train_s": 176.87735480000003,
+  "torch_version": "2.6.0+cpu",
+  "sha256": "024efd179afda3716f057df1968b1cad9ef885051b86420c68cde9284984a5d5"
+}

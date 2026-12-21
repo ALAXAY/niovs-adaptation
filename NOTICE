@@ -1,0 +1,13 @@
+NIOVS adaptation: code, data and formal verification
+Copyright 2026 Oleksii Fesenko
+
+Developed at the Kruty Heroes Military Institute of Telecommunications and
+Information Technology, Kyiv, Ukraine.
+
+This product includes data from third parties under their own licences:
+- Beijing Multi-Site Air Quality, S. Chen (2017), UCI Machine Learning Repository,
+  https://doi.org/10.24432/C5RK5G, licensed under CC BY 4.0.
+- UK Automatic Urban and Rural Network (AURN) data: © Crown 2026 copyright Defra via
+  uk-air.defra.gov.uk, licenced under the Open Government Licence v3.0.
+- US EPA Air Quality System / AirData: US Government work, public domain.
+See DATA_LICENSES.md.

@@ -1,0 +1,10 @@
+# Algorithm, tests and checks (Python 3.12)
+numpy==2.3.5
+pandas==2.2.3
+# Figures
+matplotlib
+# Extended study (experiments/ESIN_extension)
+scipy
+# Network estimates and timing (CPU build): pip install torch --index-url https://download.pytorch.org/whl/cpu
+# torch
+# threadpoolctl==3.6.0

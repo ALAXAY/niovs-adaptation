@@ -1,0 +1,22 @@
+{
+  "title": "NIOVS: adapting a nonlinear invariant state reconstruction operator to dynamic changes in the station set — code, data and formal verification",
+  "upload_type": "software",
+  "description": "<p>Reference implementation, experiments, processed data and a Lean 4 formal verification for the article <em>Adapting a nonlinear invariant state reconstruction operator to dynamic changes in the station set of a distributed observation system</em> (manuscript in preparation for Earth Science Informatics). The adaptation method lets stations of an observation network be excluded, returned or newly connected at the boundary of six-hour intervals without retraining. The archive contains the NumPy implementation of the algorithm, the experiments on UK AURN, US EPA and Beijing air-quality data, the extended comparison with spatial interpolation and graph neural networks, statistical tests, and Lean 4 / Mathlib proofs of the article's formulas.</p>",
+  "creators": [
+    {
+      "name": "Fesenko, Oleksii",
+      "orcid": "0000-0002-2114-5327",
+      "affiliation": "Kruty Heroes Military Institute of Telecommunications and Information Technology, Kyiv, Ukraine"
+    }
+  ],
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "keywords": ["state reconstruction", "distributed observation network", "asynchronous data streams", "air quality", "spatial interpolation", "graph neural networks", "Lean 4", "reproducibility"],
+  "version": "1.0.0",
+  "language": "eng",
+  "related_identifiers": [
+    {"identifier": "10.24432/C5RK5G", "relation": "isDerivedFrom", "scheme": "doi"},
+    {"identifier": "https://uk-air.defra.gov.uk/networks/network-info?view=aurn", "relation": "isDerivedFrom", "scheme": "url"},
+    {"identifier": "https://aqs.epa.gov/aqsweb/airdata/download_files.html", "relation": "isDerivedFrom", "scheme": "url"}
+  ]
+}

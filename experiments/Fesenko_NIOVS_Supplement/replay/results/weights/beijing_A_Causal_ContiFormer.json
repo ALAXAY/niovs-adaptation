@@ -1,0 +1,17 @@
+{
+  "unit": "beijing/A",
+  "model": "Causal_ContiFormer",
+  "seed": 2026,
+  "d": 48,
+  "lr": 0.003,
+  "epochs": 60,
+  "patience": 10,
+  "n_params": 52020,
+  "val_rmse": 0.18000036478042603,
+  "best_ep": 50,
+  "epochs_run": 60,
+  "epochs_max": 60,
+  "train_s": 627.9755726,
+  "torch_version": "2.6.0+cpu",
+  "sha256": "5879d8b430d1fad490bbe91166388fd46a15c4dc0d18ab4422d26887ff9c40a4"
+}

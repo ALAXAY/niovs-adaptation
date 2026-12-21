@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the article and this repository."
+title: "NIOVS: adapting a nonlinear invariant state reconstruction operator to dynamic changes in the station set — code, data and formal verification"
+type: software
+version: 1.0.0
+date-released: 2026-12-21
+license: Apache-2.0
+repository-code: "https://github.com/ALAXAY/niovs-adaptation"
+authors:
+  - family-names: Fesenko
+    given-names: Oleksii
+    orcid: "https://orcid.org/0000-0002-2114-5327"
+    affiliation: "Kruty Heroes Military Institute of Telecommunications and Information Technology, Kyiv, Ukraine"
+keywords:
+  - state reconstruction
+  - distributed observation network
+  - asynchronous data streams
+  - air quality
+  - spatial interpolation
+  - graph neural networks
+  - Lean 4
+  - reproducibility
+abstract: >-
+  Reference implementation, experiments, processed data and a Lean 4 formal verification for the
+  article on adapting the nonlinear invariant state reconstruction operator (NIOVS) to dynamic changes
+  in the station set of a distributed observation system: exclusion, return and connection of stations
+  at the boundary of six-hour intervals without retraining.
+preferred-citation:
+  type: article
+  title: "Adapting a nonlinear invariant state reconstruction operator to dynamic changes in the station set of a distributed observation system"
+  authors:
+    - family-names: Fesenko
+      given-names: Oleksii
+      orcid: "https://orcid.org/0000-0002-2114-5327"
+  journal: "Earth Science Informatics"
+  year: 2026
+  notes: "Manuscript in preparation"

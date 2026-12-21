@@ -1,0 +1,17 @@
+{
+  "unit": "hil/A",
+  "model": "Causal_ContiFormer",
+  "seed": 2026,
+  "d": 48,
+  "lr": 0.003,
+  "epochs": 60,
+  "patience": 10,
+  "n_params": 51537,
+  "val_rmse": 0.217616468667984,
+  "best_ep": 10,
+  "epochs_run": 20,
+  "epochs_max": 60,
+  "train_s": 282.7540832,
+  "torch_version": "2.6.0+cpu",
+  "sha256": "647df085ee82d9905c4becb54e419f8f51dfc4b6177a3a4b47ced4aabd9e9b02"
+}

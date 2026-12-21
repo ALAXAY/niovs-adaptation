@@ -1,0 +1,17 @@
+{
+  "unit": "hil/A",
+  "model": "Causal_ImputeFormer",
+  "seed": 2026,
+  "d": 48,
+  "lr": 0.003,
+  "epochs": 60,
+  "patience": 10,
+  "n_params": 65473,
+  "val_rmse": 0.21388809382915497,
+  "best_ep": 19,
+  "epochs_run": 29,
+  "epochs_max": 60,
+  "train_s": 716.9827699000001,
+  "torch_version": "2.6.0+cpu",
+  "sha256": "84fe1b9062cea093de27ab5670277ae47fc48d7e63079c83f29609de561efc69"
+}

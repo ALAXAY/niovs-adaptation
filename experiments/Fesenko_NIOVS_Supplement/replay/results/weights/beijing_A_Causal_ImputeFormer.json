@@ -1,0 +1,17 @@
+{
+  "unit": "beijing/A",
+  "model": "Causal_ImputeFormer",
+  "seed": 2026,
+  "d": 48,
+  "lr": 0.003,
+  "epochs": 60,
+  "patience": 10,
+  "n_params": 65956,
+  "val_rmse": 0.16844171285629272,
+  "best_ep": 53,
+  "epochs_run": 60,
+  "epochs_max": 60,
+  "train_s": 1112.2273462,
+  "torch_version": "2.6.0+cpu",
+  "sha256": "9a39b84fd216a5c027f331c795a87ffa786b9a1ccde2445725289d0b920f857f"
+}

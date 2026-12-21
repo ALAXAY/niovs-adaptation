@@ -1,0 +1,17 @@
+{
+  "unit": "hil/A",
+  "model": "Causal_GraFITi",
+  "seed": 2026,
+  "d": 48,
+  "lr": 0.003,
+  "epochs": 60,
+  "patience": 10,
+  "n_params": 23529,
+  "val_rmse": 0.19591793417930603,
+  "best_ep": 27,
+  "epochs_run": 37,
+  "epochs_max": 60,
+  "train_s": 85.4323028,
+  "torch_version": "2.6.0+cpu",
+  "sha256": "998d3c87dea3fb9d8da98d87bdd84e0068f3c6868c9d3ee2a9ee74cfa15d6a58"
+}

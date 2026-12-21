@@ -1,0 +1,17 @@
+{
+  "unit": "beijing/A",
+  "model": "Causal_GraFITi",
+  "seed": 2026,
+  "d": 48,
+  "lr": 0.003,
+  "epochs": 60,
+  "patience": 10,
+  "n_params": 24012,
+  "val_rmse": 0.19197548925876617,
+  "best_ep": 58,
+  "epochs_run": 60,
+  "epochs_max": 60,
+  "train_s": 161.7510873000001,
+  "torch_version": "2.6.0+cpu",
+  "sha256": "f5783435e1305d767be9d8ab92143e30d7dc6be5827a3bf5495089baaa6891d8"
+}

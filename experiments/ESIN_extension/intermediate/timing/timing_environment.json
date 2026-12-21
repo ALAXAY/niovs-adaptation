@@ -1,0 +1,22 @@
+{
+  "affinity": [
+    1
+  ],
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "python": "3.13.18",
+  "torch": "2.16.0+cu132",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "threads": 1,
+  "interop": 1,
+  "pools": [
+    [
+      "openblas",
+      1
+    ],
+    [
+      "openmp",
+      1
+    ]
+  ]
+}

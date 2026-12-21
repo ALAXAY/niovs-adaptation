@@ -1,0 +1,17 @@
+{
+  "unit": "hil/A",
+  "model": "Causal_MSAGNN",
+  "seed": 2026,
+  "d": 48,
+  "lr": 0.003,
+  "epochs": 60,
+  "patience": 10,
+  "n_params": 46993,
+  "val_rmse": 0.18298141658306122,
+  "best_ep": 19,
+  "epochs_run": 29,
+  "epochs_max": 60,
+  "train_s": 196.87839659999997,
+  "torch_version": "2.6.0+cpu",
+  "sha256": "bbf033bf92e5ce1ce22c446df4271c34779fdde6f234fdafa6015381d69878e1"
+}

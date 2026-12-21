@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+formal_verification/.lake/
+experiments/NIOVS_Exp11/fit_tmp.npz
+experiments/Fesenko_NIOVS_Supplement/replay/exp9_run/

@@ -1,0 +1,17 @@
+{
+  "unit": "beijing/A",
+  "model": "Causal_GRIN",
+  "seed": 2026,
+  "d": 48,
+  "lr": 0.003,
+  "epochs": 60,
+  "patience": 10,
+  "n_params": 27412,
+  "val_rmse": 0.16906939446926117,
+  "best_ep": 58,
+  "epochs_run": 60,
+  "epochs_max": 60,
+  "train_s": 231.26581799999997,
+  "torch_version": "2.6.0+cpu",
+  "sha256": "7864defe0f6c33bc54b9284289ff4ef4f95cfdf925c2376302c1c95e294ebba4"
+}

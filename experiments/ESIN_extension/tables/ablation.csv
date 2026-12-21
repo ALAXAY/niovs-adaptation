@@ -1,0 +1,7 @@
+variant,rmse_new_station_aurn,rmse_base_stations_aurn,rmse_new_stations_epa
+"Full algorithm, rho0 = median pairwise correlation",1.363225897611848,1.2597541139032906,1.7496725722509903
+Without fallback estimation,1.7461473306476285,,1.7678382113241882
+rho0 = 0,1.3632258976118483,1.271164342424684,
+"rho0 = 1, no correlation factor",1.3632258976118483,1.2657195400774144,
+New station ignored by the base stations,,1.2707739181509219,
+Readout coefficients fitted on AURN,,,1.7526875427582536

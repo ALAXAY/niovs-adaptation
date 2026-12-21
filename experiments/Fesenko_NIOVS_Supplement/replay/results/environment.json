@@ -1,0 +1,44 @@
+{
+  "cpu": "AMD Ryzen 7 5800H with Radeon Graphics",
+  "system": "Windows-10-10.0.26300-SP0",
+  "python": "3.9.21",
+  "torch": "2.6.0+cpu",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "sklearn": "1.6.1",
+  "pandas": "2.2.3",
+  "pyarrow": "21.0.0",
+  "pools": [
+    [
+      "libopenblas",
+      1
+    ],
+    [
+      "libopenblas",
+      1
+    ],
+    [
+      "vcomp",
+      1
+    ],
+    [
+      "libiomp",
+      1
+    ],
+    [
+      "libiomp",
+      1
+    ]
+  ],
+  "threads": 1,
+  "interop": 1,
+  "timer": "namespace(implementation='QueryPerformanceCounter()', monotonic=True, adjustable=False, resolution=1e-07)",
+  "network_seed": 2026,
+  "delay_seed": 11,
+  "regime": "x1",
+  "warmup": 32,
+  "repeats": 2,
+  "smoke": false,
+  "scope": "normalized arrivals to estimate",
+  "batch": 1
+}

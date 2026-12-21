@@ -1,0 +1,17 @@
+{
+  "unit": "hil/A",
+  "model": "Causal_CSDI",
+  "seed": 2026,
+  "d": 48,
+  "lr": 0.003,
+  "epochs": 60,
+  "patience": 10,
+  "n_params": 36913,
+  "val_rmse": 0.23970088362693787,
+  "best_ep": 14,
+  "epochs_run": 24,
+  "epochs_max": 60,
+  "train_s": 94.60532509999996,
+  "torch_version": "2.6.0+cpu",
+  "sha256": "937d6240ace2fa2b06ef89a464171595bbd5231de2b729525280bf126a142515"
+}

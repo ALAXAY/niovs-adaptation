@@ -1,0 +1,17 @@
+{
+  "unit": "beijing/A",
+  "model": "Causal_MSAGNN",
+  "seed": 2026,
+  "d": 48,
+  "lr": 0.003,
+  "epochs": 60,
+  "patience": 10,
+  "n_params": 47308,
+  "val_rmse": 0.17557689547538757,
+  "best_ep": 51,
+  "epochs_run": 60,
+  "epochs_max": 60,
+  "train_s": 273.1154603,
+  "torch_version": "2.6.0+cpu",
+  "sha256": "db830945ffae1a597ded49997279e696de39ee511b62b05e1d59f66f03bfe842"
+}
