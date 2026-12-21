@@ -1,5 +1,7 @@
 # NIOVS: adapting a nonlinear invariant state reconstruction operator to dynamic changes in the station set
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25505741.svg)](https://doi.org/10.5281/zenodo.25505741)
+
 Code, data and formal verification for the article
 
 > O. Fesenko. *Adapting a nonlinear invariant state reconstruction operator to dynamic changes in the station set of a distributed observation system.* Manuscript in preparation for *Earth Science Informatics*, 2026.
@@ -94,7 +96,12 @@ All mathematical statements of the article (the memory recursion, normalization 
 
 ## Citation and licence
 
-Cite the article and this repository; `CITATION.cff` holds the metadata, and each release is archived on Zenodo with a DOI.
+Cite the article and this repository; `CITATION.cff` holds the metadata. Each release is archived on Zenodo:
+
+- version 1.0.0, used in the article: [10.5281/zenodo.25505741](https://doi.org/10.5281/zenodo.25505741);
+- all versions (resolves to the latest): [10.5281/zenodo.25505740](https://doi.org/10.5281/zenodo.25505740).
+
+> O. Fesenko. NIOVS: adapting a nonlinear invariant state reconstruction operator to dynamic changes in the station set — code, data and formal verification (v1.0.0). Zenodo, 2026. https://doi.org/10.5281/zenodo.25505741
 
 Code: Apache License 2.0 (`LICENSE`). Data, results and figures produced in this work: CC BY 4.0. Third-party data keep their own licences (`DATA_LICENSES.md`).
 

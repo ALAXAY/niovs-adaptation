@@ -4,6 +4,14 @@ title: "NIOVS: adapting a nonlinear invariant state reconstruction operator to d
 type: software
 version: 1.0.0
 date-released: 2026-12-21
+doi: 10.5281/zenodo.25505741
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25505741
+    description: "Zenodo archive of version 1.0.0"
+  - type: doi
+    value: 10.5281/zenodo.25505740
+    description: "Zenodo concept DOI (all versions)"
 license: Apache-2.0
 repository-code: "https://github.com/ALAXAY/niovs-adaptation"
 authors:
