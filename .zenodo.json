@@ -9,7 +9,7 @@
       "affiliation": "Kruty Heroes Military Institute of Telecommunications and Information Technology, Kyiv, Ukraine"
     }
   ],
-  "license": "Apache-2.0",
+  "license": "apache-2.0",
   "access_right": "open",
   "keywords": ["state reconstruction", "distributed observation network", "asynchronous data streams", "air quality", "spatial interpolation", "graph neural networks", "Lean 4", "reproducibility"],
   "version": "1.0.0",
