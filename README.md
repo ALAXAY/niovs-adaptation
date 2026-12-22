@@ -1,10 +1,10 @@
-# NIOVS: adapting a nonlinear invariant state reconstruction operator to dynamic changes in the station set
+# NIOVS: a method for state reconstruction in distributed observation systems under a dynamically changing set of data sources
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25505741.svg)](https://doi.org/10.5281/zenodo.25505741)
 
 Code, data and formal verification for the article
 
-> O. Fesenko. *Adapting a nonlinear invariant state reconstruction operator to dynamic changes in the station set of a distributed observation system.* Manuscript in preparation for *Earth Science Informatics*, 2026.
+> O. Fesenko. *A method for state reconstruction in distributed observation systems under a dynamically changing set of data sources based on a nonlinear invariant operator.* Manuscript in preparation for *Earth Science Informatics*, 2026.
 
 The nonlinear invariant state reconstruction operator (NIOVS) estimates the six-hour means of the measured quantities of every station of a distributed observation network from asynchronously delivered, delayed and incomplete messages. Each station keeps a multi-band exponential memory of its samples; the estimates of stations are aligned in time through weighted increments of neighbouring stations, and a linear readout turns the resulting features into estimates. The adaptation method lets stations be excluded, returned or newly connected at the boundary of a six-hour interval without retraining: the memory of the retained stations is copied, the link matrix is extended by one row and column for a new station, and a fallback estimation covers stations without a reference measurement. The repository contains the reference implementation, the experiments of the article, the data used and a Lean 4 proof of the article's formulas.
 
@@ -101,7 +101,7 @@ Cite the article and this repository; `CITATION.cff` holds the metadata. Each re
 - version 1.0.0, used in the article: [10.5281/zenodo.25505741](https://doi.org/10.5281/zenodo.25505741);
 - all versions (resolves to the latest): [10.5281/zenodo.25505740](https://doi.org/10.5281/zenodo.25505740).
 
-> O. Fesenko. NIOVS: adapting a nonlinear invariant state reconstruction operator to dynamic changes in the station set — code, data and formal verification (v1.0.0). Zenodo, 2026. https://doi.org/10.5281/zenodo.25505741
+> O. Fesenko. NIOVS: a method for state reconstruction in distributed observation systems under a dynamically changing set of data sources — code, data and formal verification (v1.0.0). Zenodo, 2026. https://doi.org/10.5281/zenodo.25505741
 
 Code: Apache License 2.0 (`LICENSE`). Data, results and figures produced in this work: CC BY 4.0. Third-party data keep their own licences (`DATA_LICENSES.md`).
 
