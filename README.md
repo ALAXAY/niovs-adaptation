@@ -1,10 +1,10 @@
-# NIOVS: a method for state reconstruction in distributed observation systems under a dynamically changing set of data sources
+# NIOVS: a method for adapting the nonlinear invariant state reconstruction operator under changes in the set of data sources
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25505741.svg)](https://doi.org/10.5281/zenodo.25505741)
 
 Code, data and formal verification for the article
 
-> O. Fesenko. *A method for state reconstruction in distributed observation systems under a dynamically changing set of data sources based on a nonlinear invariant operator.* Manuscript in preparation for *Earth Science Informatics*, 2026.
+> O. Fesenko. *A method for adapting the nonlinear invariant state reconstruction operator of a distributed observation system under changes in the set of data sources.* Manuscript in preparation for *Earth Science Informatics*, 2026.
 
 The nonlinear invariant state reconstruction operator (NIOVS) estimates the six-hour means of the measured quantities of every station of a distributed observation network from asynchronously delivered, delayed and incomplete messages. Each station keeps a multi-band exponential memory of its samples; the estimates of stations are aligned in time through weighted increments of neighbouring stations, and a linear readout turns the resulting features into estimates. The adaptation method lets stations be excluded, returned or newly connected at the boundary of a six-hour interval without retraining: the memory of the retained stations is copied, the link matrix is extended by one row and column for a new station, and a fallback estimation covers stations without a reference measurement. The repository contains the reference implementation, the experiments of the article, the data used and a Lean 4 proof of the article's formulas.
 

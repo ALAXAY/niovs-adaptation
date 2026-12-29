@@ -30,12 +30,12 @@ keywords:
   - reproducibility
 abstract: >-
   Reference implementation, experiments, processed data and a Lean 4 formal verification for the
-  article on a method for state reconstruction in distributed observation systems under a dynamically
-  changing set of data sources, based on the nonlinear invariant operator (NIOVS): exclusion, return
-  and connection of stations at the boundary of six-hour intervals without retraining.
+  article on a method for adapting the nonlinear invariant state reconstruction operator (NIOVS) of a
+  distributed observation system under changes in the set of data sources: exclusion, return and
+  connection of stations at the boundary of six-hour intervals without retraining.
 preferred-citation:
   type: article
-  title: "A method for state reconstruction in distributed observation systems under a dynamically changing set of data sources based on a nonlinear invariant operator"
+  title: "A method for adapting the nonlinear invariant state reconstruction operator of a distributed observation system under changes in the set of data sources"
   authors:
     - family-names: Fesenko
       given-names: Oleksii
